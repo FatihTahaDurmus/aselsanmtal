@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main() {
+    int sayi;
+    scanf("%d", &sayi);
+
+    if (sayi > 0)
+        printf("Pozitif\n");
+    else if (sayi < 0)
+        printf("Negatif\n");
+    else
+        printf("Sifir\n");
+
+    return 0;
+}
